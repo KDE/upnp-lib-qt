@@ -7,3 +7,5 @@ CMakeLists.txt.user
 .reuse
 .kdev4/
 *.kdev4
+.clang-format
+compile_commands.json
