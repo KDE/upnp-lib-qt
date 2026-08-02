@@ -9,7 +9,7 @@ set(CMAKE_CXX_STANDARD 17)
 
 project(UpnpLibQt VERSION 0.1)
 
-set(KF5_VERSION "5.59.0")
+set(KF5_VERSION "6.0.0")
 
 include(FeatureSummary)
 find_package(ECM ${KF5_VERSION}  NO_MODULE)
@@ -19,7 +19,7 @@ feature_summary(WHAT REQUIRED_PACKAGES_NOT_FOUND FATAL_ON_MISSING_REQUIRED_PACKA
 set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
 
 include(KDEInstallDirs)
-include(KDEFrameworkCompilerSettings NO_POLICY_SCOPE)
+include(KDECompilerSettings NO_POLICY_SCOPE)
 include(KDECMakeSettings)
 include(GenerateExportHeader)
 
